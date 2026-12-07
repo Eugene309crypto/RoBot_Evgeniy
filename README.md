@@ -3,10 +3,10 @@ The Evgeny robot is a test text assistant that is under development. But first y
 
 # как запустить:
 ```bash
-python bot1.py
+python Bot1.py
 ```
 # если не сработало:
 ```bash
-python3 bot1.py
+python3 Bot1.py
 ```
 # зависит от версии вашего Python.
